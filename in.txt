@@ -1,0 +1,6 @@
+Dacia Logan,SV-00-AAA,disponibil
+Fiat Albea,SV-33-DDD,indisponibil
+Dacia Sandero,SV-11-BBB,disponibil
+Opel Astra,SV-44-EEE,indisponibil
+Dacia Duster,SV-22-CCC,disponibil
+Ford Focus,SV-55-FFF,indisponibil

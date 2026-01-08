@@ -1,0 +1,8 @@
+MODEL        NUMAR
+-----------------
+Dacia Logan    SV-00-AAA
+Fiat Albea    SV-33-DDD
+Dacia Sandero    SV-11-BBB
+Opel Astra    SV-44-EEE
+Dacia Duster    SV-22-CCC
+Ford Focus    SV-55-FFF
